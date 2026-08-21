@@ -1,3 +1,19 @@
+# Executables
 *.exe
-
 *.out
+*.app
+
+# Compiled Object Files & Libraries
+*.o
+*.obj
+*.a
+*.lib
+*.so
+*.dll
+*.dylib
+
+# Common Build/IDE Directories
+build/
+.vscode/
+.idea/
+
