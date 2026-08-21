@@ -1,28 +1,19 @@
 #include<iostream>
 
-int fibonacci_series(int n, int current, int next) {
-	
-	if(n==0) return n;
-
-	std::cout << current << " ";	
-
-	return fibonacci_series(n-1, current+next, current+next+1);
-}
-
 int main() {
+	int n, current;
+	std::cin >> n;
 
-	int n=8;
-	// std::cin >> n;
-
-	// fibonacci_series(n, 0, 1);
-	int current =2;
-
-	for (int previous_2 = current -2, previous = current -1, i=0; i<n; i++) {
-		current = previous_2 + previous;
-		std::cout << current << " ";
-		previous_2 = previous;
-		previous = current;
-		current++;	
+	if (n==0) std::cout << 0;
+	else {
+		for (int previous_2 = 0, previous = 1, i=0; i<n-1; i++) {
+			// std::cout << previous_2 << " ";
+			current = previous_2 + previous;
+			previous_2 = previous;
+			previous = current;	
+		}
 	}
+
+	std::cout << current;
 	return 0;
 }
