@@ -1,4 +1,5 @@
 #include<iostream>
+#include<climits>
 
 int main() {
 
@@ -14,7 +15,7 @@ int main() {
 		std::cout << arr[i];
 	}
 
-	int largest=-1, second_largest=-1;
+	int largest=INT_MIN, second_largest=INT_MIN;
 
 	for(int i=0; i<n; i++) {
 		
@@ -29,7 +30,8 @@ int main() {
 	}
 
 	std::cout << "\nLargest number is: " << largest;
-	std::cout << "\nSecond Largest number is: " << second_largest;
+	if (second_largest == INT_MIN) std::cout << "\nSecond Largest number is: " << -1;
+	else std::cout << "\nSecond Largest number is: " << second_largest;
 
 	return 0;
 }
